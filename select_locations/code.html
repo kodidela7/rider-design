@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#dafce6",
+              "primary-fixed": "#6bfe9c",
+              "outline": "#7b7b7a",
+              "error-dim": "#4e0309",
+              "surface-container-high": "#eae8e7",
+              "error-container": "#fe8983",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#403f3f",
+              "outline-variant": "#b2b2b1",
+              "on-tertiary": "#e6ffee",
+              "on-surface": "#323233",
+              "on-background": "#323233",
+              "background": "#fcf9f8",
+              "surface-tint": "#006d37",
+              "surface-bright": "#fcf9f8",
+              "secondary-fixed-dim": "#d6d4d3",
+              "tertiary-fixed": "#dafce6",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "secondary-fixed": "#e5e2e1",
+              "primary-dim": "#00602f",
+              "primary-container": "#6bfe9c",
+              "secondary-dim": "#545353",
+              "on-primary-fixed": "#004a23",
+              "secondary-container": "#e5e2e1",
+              "on-primary-fixed-variant": "#006a35",
+              "inverse-primary": "#6bfe9c",
+              "surface": "#fcf9f8",
+              "primary-fixed-dim": "#5bef90",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "tertiary": "#486555",
+              "on-tertiary-fixed": "#335040",
+              "on-secondary": "#fbf8f8",
+              "surface-dim": "#dbdad9",
+              "inverse-surface": "#0e0e0e",
+              "surface-container-highest": "#e4e2e2",
+              "surface-container-low": "#f6f3f2",
+              "tertiary-fixed-dim": "#ccedd8",
+              "primary": "#006d37",
+              "inverse-on-surface": "#9e9c9c",
+              "on-surface-variant": "#5f5f5f",
+              "tertiary-dim": "#3c5949",
+              "error": "#9f403d",
+              "on-error": "#fff7f6",
+              "on-secondary-container": "#525151",
+              "on-primary": "#e3ffe4",
+              "on-error-container": "#752121",
+              "secondary": "#605f5f",
+              "surface-container": "#f0eded",
+              "on-tertiary-container": "#446252",
+              "on-primary-container": "#005f2f",
+              "surface-variant": "#e4e2e2"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #fcf9f8;
+      }
+      .tonal-shift-bg {
+        background-color: #f6f3f2;
+      }
+      .no-border-tonal-overlap {
+        border: none;
+      }
+      .flat-no-shadows {
+        box-shadow: none;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<header class="flex justify-between items-center w-full px-5 py-4 bg-transparent sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center h-10 w-10 rounded-full hover:bg-zinc-100 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-xl font-black text-zinc-900 tracking-tight">Where to?</h1>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-10 w-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="User profile avatar close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYSTRuI7kQqx6J5AGr9PklEL8xNV8fzgXGTfL608mGcZZkBRRlKYtRDjoBQgrx9RJRz3gYFHUKKAndUZbXddbFGQ-z0MwNrAauc5zJXMALmbaFKIEkx_YfhKGzY4Ag7-WPvE4cGQ5uaey8aI0o1c4BNhG-aXX1Gw7mmARGQ_q42jdHXeNcGnCd0ip0HXmGzG5d3lkc2X2pwEm-3O007TMAmkcZ496B3Q3VQW0Z_v_rWS8FqmfFDWU1P7f3-vxgRjPoZ5vE07dQcF8"/>
+</div>
+</div>
+</header>
+<main class="px-5 pt-4 max-w-2xl mx-auto">
+<section class="space-y-4">
+<div class="bg-surface-container-low rounded-[2rem] p-6 relative">
+<div class="absolute left-[2.35rem] top-14 bottom-14 w-[2px] bg-outline-variant/30 flex flex-col justify-between items-center">
+<div class="w-1.5 h-1.5 rounded-full bg-primary ring-4 ring-primary-container/30"></div>
+<div class="w-1.5 h-1.5 bg-on-surface"></div>
+</div>
+<div class="space-y-6 pl-10">
+<div class="group">
+<label class="block text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-1">Pickup</label>
+<div class="flex items-center justify-between">
+<input class="w-full bg-transparent border-none p-0 text-lg font-medium focus:ring-0 placeholder:text-on-surface-variant/50" readonly="" type="text" value="Current Location"/>
+<span class="material-symbols-outlined text-primary" data-icon="my_location" style="font-variation-settings: 'FILL' 1;">my_location</span>
+</div>
+</div>
+<div class="h-[1px] bg-outline-variant/10 -ml-10"></div>
+<div class="group">
+<label class="block text-[10px] font-bold tracking-widest text-primary uppercase mb-1">Destination</label>
+<input autofocus="" class="w-full bg-transparent border-none p-0 text-xl font-semibold focus:ring-0 placeholder:text-on-surface-variant/40" placeholder="Enter Destination" type="text"/>
+</div>
+</div>
+</div>
+<div class="flex gap-3 overflow-x-auto py-2 no-scrollbar">
+<button class="flex-none flex items-center gap-2 px-4 py-2.5 bg-surface-container-lowest rounded-full shadow-sm hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="map">map</span>
+<span class="text-sm font-semibold">Set on Map</span>
+</button>
+<button class="flex-none flex items-center gap-2 px-4 py-2.5 bg-surface-container-lowest rounded-full shadow-sm hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-semibold">Saved</span>
+</button>
+</div>
+</section>
+<section class="mt-10">
+<h2 class="text-[11px] font-bold tracking-[0.15em] text-on-surface-variant uppercase mb-6 px-1">Recent Destinations</h2>
+<div class="space-y-1">
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-center h-12 w-12 rounded-2xl bg-surface-container-high text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-4 group-last:border-none">
+<h3 class="text-base font-semibold text-on-surface">The Grand Hyatt Regency</h3>
+<p class="text-sm text-on-surface-variant">1098 Market St, San Francisco, CA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-center h-12 w-12 rounded-2xl bg-surface-container-high text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="work" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-4 group-last:border-none">
+<h3 class="text-base font-semibold text-on-surface">Design District Office</h3>
+<p class="text-sm text-on-surface-variant">450 Townsend St, San Francisco, CA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-center h-12 w-12 rounded-2xl bg-surface-container-high text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<div class="flex-1 border-b border-outline-variant/10 pb-4 group-last:border-none">
+<h3 class="text-base font-semibold text-on-surface">SFO International Airport</h3>
+<p class="text-sm text-on-surface-variant">Departures Level, Terminal 3</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-center h-12 w-12 rounded-2xl bg-surface-container-high text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<div class="flex-1 pb-4">
+<h3 class="text-base font-semibold text-on-surface">Tartine Manufactory</h3>
+<p class="text-sm text-on-surface-variant">595 Alabama St, San Francisco, CA</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<div class="bg-surface-container-high/50 rounded-3xl p-6 border border-outline-variant/5">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-sm font-bold text-on-surface">Quick Selection</h2>
+<span class="text-xs font-semibold text-primary">View all</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<p class="text-xs font-bold text-on-surface uppercase tracking-tight">Home</p>
+<p class="text-[10px] text-on-surface-variant truncate">Add address</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="fitness_center">fitness_center</span>
+<p class="text-xs font-bold text-on-surface uppercase tracking-tight">Gym</p>
+<p class="text-[10px] text-on-surface-variant truncate">Add address</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-12px_24px_rgba(0,0,0,0.06)] z-50">
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/30 text-emerald-900 dark:text-emerald-100 rounded-2xl px-5 py-2 transition-all scale-100" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Payments</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

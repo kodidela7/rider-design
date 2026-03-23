@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Driver Ratings &amp; Reviews - Lumina Velocity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#fff7f6",
+              "inverse-on-surface": "#9e9c9c",
+              "tertiary-container": "#dafce6",
+              "primary-fixed-dim": "#5bef90",
+              "on-tertiary": "#e6ffee",
+              "primary-container": "#6bfe9c",
+              "surface-variant": "#e4e2e2",
+              "error-container": "#fe8983",
+              "surface-dim": "#dbdad9",
+              "on-background": "#323233",
+              "surface-container-low": "#f6f3f2",
+              "on-secondary-fixed": "#403f3f",
+              "inverse-primary": "#6bfe9c",
+              "on-tertiary-fixed": "#335040",
+              "outline-variant": "#b2b2b1",
+              "secondary-fixed-dim": "#d6d4d3",
+              "surface-tint": "#006d37",
+              "on-primary-fixed": "#004a23",
+              "on-error-container": "#752121",
+              "tertiary-fixed-dim": "#ccedd8",
+              "on-surface-variant": "#5f5f5f",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#0e0e0e",
+              "tertiary-fixed": "#dafce6",
+              "on-secondary-container": "#525151",
+              "surface-container-highest": "#e4e2e2",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "on-primary-container": "#005f2f",
+              "secondary-fixed": "#e5e2e1",
+              "on-secondary": "#fbf8f8",
+              "on-surface": "#323233",
+              "secondary-container": "#e5e2e1",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "tertiary-dim": "#3c5949",
+              "surface-container-lowest": "#ffffff",
+              "error": "#9f403d",
+              "surface": "#fcf9f8",
+              "outline": "#7b7b7a",
+              "secondary-dim": "#545353",
+              "primary-fixed": "#6bfe9c",
+              "primary": "#006d37",
+              "surface-container": "#f0eded",
+              "secondary": "#605f5f",
+              "on-tertiary-container": "#446252",
+              "on-primary-fixed-variant": "#006a35",
+              "on-primary": "#e3ffe4",
+              "surface-container-high": "#eae8e7",
+              "tertiary": "#486555",
+              "primary-dim": "#00602f",
+              "error-dim": "#4e0309",
+              "background": "#fcf9f8"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8]/80 backdrop-blur-xl bg-gradient-to-b from-[#f6f3f2] to-transparent shadow-[0_12px_24px_rgba(50,50,51,0.06)]">
+<div class="flex justify-between items-center h-16 px-5 w-full">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#006d37] hover:bg-[#e4e2e2]/50 transition-colors active:scale-95 duration-200 ease-out p-2 rounded-full">
+                    menu
+                </button>
+<h1 class="text-lg font-bold text-[#006d37] uppercase tracking-wider font-['Inter']">Driver Console</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img class="w-full h-full object-cover" data-alt="Driver profile photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAVGI-oTC0084zCVBX53Yd8IlV9xiMS_FR9XPQCECpMgIyDQdgfawsxEnGfEApEg0NBGGCfxLS1BBB_X13VGSjdDo6JYXtm9nKq13BXEwrabuuE9Qf3VSnnpcSn-9r4ATOEnu9gbHJzNyGIwIRgUvQikCtX2HvnaIF6FlARfmIq1Nrqi0PxXg_b2lawhaOK0MJUmnTeCdxM3FsnTpxuEmD4nKxu3_W2rj7ddpH33PoQS83wlQbOVASDJ_0hpLKi6j3-NjpjRVLcWU"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-5 max-w-5xl mx-auto min-h-screen">
+<!-- Ratings Overview: Bento Style -->
+<section class="mb-10 grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Score Card -->
+<div class="md:col-span-5 bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_12px_24px_rgba(50,50,51,0.04)] flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 rounded-bl-[100%]"></div>
+<div class="text-label-md uppercase tracking-widest text-outline mb-2 font-semibold">Your Rating</div>
+<div class="text-[5rem] font-black leading-none text-primary tracking-tighter">4.98</div>
+<div class="flex gap-1 mt-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<div class="text-body-lg text-outline mt-4 font-medium italic">"Exceptional performance"</div>
+</div>
+<!-- Distribution Chart Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_12px_24px_rgba(50,50,51,0.04)]">
+<h2 class="text-label-md uppercase tracking-widest text-outline mb-6 font-semibold">Rating Distribution</h2>
+<div class="space-y-4">
+<!-- 5 Stars -->
+<div class="flex items-center gap-4">
+<span class="w-4 text-label-md font-bold">5</span>
+<div class="flex-1 h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[92%] bg-gradient-to-r from-primary to-primary-container rounded-full"></div>
+</div>
+<span class="w-12 text-right text-label-md font-semibold text-outline">2,412</span>
+</div>
+<!-- 4 Stars -->
+<div class="flex items-center gap-4">
+<span class="w-4 text-label-md font-bold">4</span>
+<div class="flex-1 h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[6%] bg-gradient-to-r from-primary to-primary-container rounded-full"></div>
+</div>
+<span class="w-12 text-right text-label-md font-semibold text-outline">158</span>
+</div>
+<!-- 3 Stars -->
+<div class="flex items-center gap-4">
+<span class="w-4 text-label-md font-bold">3</span>
+<div class="flex-1 h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[1%] bg-gradient-to-r from-primary to-primary-container rounded-full"></div>
+</div>
+<span class="w-12 text-right text-label-md font-semibold text-outline">24</span>
+</div>
+<!-- 2 Stars -->
+<div class="flex items-center gap-4">
+<span class="w-4 text-label-md font-bold">2</span>
+<div class="flex-1 h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[0.5%] bg-primary rounded-full"></div>
+</div>
+<span class="w-12 text-right text-label-md font-semibold text-outline">8</span>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-4">
+<span class="w-4 text-label-md font-bold">1</span>
+<div class="flex-1 h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[0.5%] bg-error rounded-full"></div>
+</div>
+<span class="w-12 text-right text-label-md font-semibold text-outline">4</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Filters Section -->
+<div class="flex items-center gap-3 overflow-x-auto pb-6 no-scrollbar">
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-primary text-on-primary font-semibold text-sm transition-all active:scale-95 shadow-lg shadow-primary/20">All Reviews</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all active:scale-95">5-Star</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all active:scale-95">4-Star</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all active:scale-95">3-Star</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all active:scale-95">Critical</button>
+</div>
+<!-- Recent Reviews List -->
+<div class="space-y-6">
+<h3 class="text-label-md uppercase tracking-[0.2em] text-outline font-bold mb-4">Recent Reviews</h3>
+<!-- Review Card 1 -->
+<div class="bg-surface-container-low rounded-3xl p-6 transition-transform hover:translate-y-[-4px] duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Private Guest</p>
+<p class="text-xs text-outline font-medium">October 24, 2023 • 14:30</p>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">5.0</span>
+</div>
+</div>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                    "Professional driver and the car was very clean. Arrived exactly on time and knew the best route to avoid city traffic. Highly recommended!"
+                </p>
+<div class="mt-4 flex gap-2">
+<span class="bg-surface-container-highest px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider text-outline">Clean Car</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider text-outline">Punctual</span>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-container-low rounded-3xl p-6 transition-transform hover:translate-y-[-4px] duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Private Guest</p>
+<p class="text-xs text-outline font-medium">October 23, 2023 • 09:15</p>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">5.0</span>
+</div>
+</div>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                    "Alex is great! Had a nice conversation and the ride was smooth. Best driver in the gold tier for sure."
+                </p>
+<div class="mt-4 flex gap-2">
+<span class="bg-surface-container-highest px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider text-outline">Good Conversation</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider text-outline">Smooth Ride</span>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-container-low rounded-3xl p-6 transition-transform hover:translate-y-[-4px] duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Private Guest</p>
+<p class="text-xs text-outline font-medium">October 22, 2023 • 21:45</p>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.0</span>
+</div>
+</div>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                    "Everything was perfect, just a bit of a detour due to roadworks which wasn't the driver's fault."
+                </p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#ffffff]/80 backdrop-blur-2xl rounded-t-[2.5rem] shadow-[0_-12px_24px_rgba(50,50,51,0.08)]">
+<a class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">sensors</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest">Go Online</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#dafce6] text-[#006d37] rounded-[2rem] px-6 py-2 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">reviews</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest">Ratings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">account_circle</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>

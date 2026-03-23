@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-container": "#dafce6",
+                        "primary-fixed": "#6bfe9c",
+                        "outline": "#7b7b7a",
+                        "error-dim": "#4e0309",
+                        "surface-container-high": "#eae8e7",
+                        "error-container": "#fe8983",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#403f3f",
+                        "outline-variant": "#b2b2b1",
+                        "on-tertiary": "#e6ffee",
+                        "on-surface": "#323233",
+                        "on-background": "#323233",
+                        "background": "#fcf9f8",
+                        "surface-tint": "#006d37",
+                        "surface-bright": "#fcf9f8",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "tertiary-fixed": "#dafce6",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary-dim": "#00602f",
+                        "primary-container": "#6bfe9c",
+                        "secondary-dim": "#545353",
+                        "on-primary-fixed": "#004a23",
+                        "secondary-container": "#e5e2e1",
+                        "on-primary-fixed-variant": "#006a35",
+                        "inverse-primary": "#6bfe9c",
+                        "surface": "#fcf9f8",
+                        "primary-fixed-dim": "#5bef90",
+                        "on-tertiary-fixed-variant": "#4f6d5c",
+                        "tertiary": "#486555",
+                        "on-tertiary-fixed": "#335040",
+                        "on-secondary": "#fbf8f8",
+                        "surface-dim": "#dbdad9",
+                        "inverse-surface": "#0e0e0e",
+                        "surface-container-highest": "#e4e2e2",
+                        "surface-container-low": "#f6f3f2",
+                        "tertiary-fixed-dim": "#ccedd8",
+                        "primary": "#006d37",
+                        "inverse-on-surface": "#9e9c9c",
+                        "on-surface-variant": "#5f5f5f",
+                        "tertiary-dim": "#3c5949",
+                        "error": "#9f403d",
+                        "on-error": "#fff7f6",
+                        "on-secondary-container": "#525151",
+                        "on-primary": "#e3ffe4",
+                        "on-error-container": "#752121",
+                        "secondary": "#605f5f",
+                        "surface-container": "#f0eded",
+                        "on-tertiary-container": "#446252",
+                        "on-primary-container": "#005f2f",
+                        "surface-variant": "#e4e2e2"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #006d37 0%, #6bfe9c 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col">
+<!-- Hero Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-8 relative overflow-hidden">
+<!-- Background Decorative Elements -->
+<div class="absolute top-[-10%] right-[-10%] w-64 h-64 rounded-full bg-primary-container/20 blur-3xl"></div>
+<div class="absolute bottom-[-5%] left-[-5%] w-80 h-80 rounded-full bg-tertiary-container/30 blur-3xl"></div>
+<!-- Illustration Container (Asymmetric Layout) -->
+<div class="relative w-full max-w-md mb-12">
+<div class="relative z-10 aspect-square rounded-[3rem] overflow-hidden bg-surface-container-low shadow-[0_12px_24px_rgba(0,0,0,0.06)]">
+<img alt="Abstract map with vehicle indicator" class="w-full h-full object-cover opacity-90" data-alt="Modern abstract map view with a car icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzg2gzGQB_5dZGbPoPChtPbkLv3lIirl9oJu_GBLjuI00xIxVPZAogRf62nzEh6qX-BhoUxqBflqol1baBsuGX-BLOqwctQAr823UduzULrvGMzNU1xXY-dZYYDq6maEuSd662V1QXX7NbpAFXMW66-d0b5s_7lzLWSm3cF8HIsICHPhlD4IaN47Tjxv37japqOzEittBA6yIqiabZ2iqIAFaAvxkdsyRaFSmmLR_aoo1UcjmdinJrZ_Q_AJaSx9Nun4Pt4-m8sdE"/>
+<!-- Floating Glass Card (Organic Asymmetry) -->
+<div class="absolute bottom-6 right-6 p-4 glass-panel rounded-2xl shadow-lg border border-white/20">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full kinetic-gradient flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase">Current Status</div>
+<div class="text-sm font-semibold">Locating...</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Background "Shadow" Card for Depth -->
+<div class="absolute inset-0 translate-x-4 translate-y-4 -z-10 bg-surface-container-high rounded-[3rem]"></div>
+</div>
+<!-- Textual Content -->
+<div class="text-center max-w-sm space-y-6">
+<h1 class="text-on-surface font-headline font-bold text-3xl md:text-4xl tracking-tight leading-tight">
+                Enable Location Services
+            </h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                To provide the best ride-hailing experience, we need to know where you are for pickup and navigation.
+            </p>
+</div>
+</main>
+<!-- Action Section -->
+<footer class="p-8 space-y-4 max-w-md mx-auto w-full mb-10">
+<!-- Primary Action -->
+<button class="w-full py-5 rounded-2xl kinetic-gradient text-white font-semibold text-lg shadow-xl active:scale-95 transition-all duration-200 flex items-center justify-center gap-2 group">
+            Allow Access
+            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<!-- Secondary Action -->
+<button class="w-full py-4 rounded-2xl bg-surface-container-low text-on-surface font-medium text-base hover:bg-surface-container-high active:scale-95 transition-all duration-200">
+            Not Now
+        </button>
+<!-- Privacy Note -->
+<p class="text-center text-[10px] uppercase tracking-[0.1em] font-bold text-outline-variant mt-4">
+            Encrypted • Secure • Precise
+        </p>
+</footer>
+</body></html>

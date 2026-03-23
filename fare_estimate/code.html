@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#dafce6",
+              "primary-fixed": "#6bfe9c",
+              "outline": "#7b7b7a",
+              "error-dim": "#4e0309",
+              "surface-container-high": "#eae8e7",
+              "error-container": "#fe8983",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#403f3f",
+              "outline-variant": "#b2b2b1",
+              "on-tertiary": "#e6ffee",
+              "on-surface": "#323233",
+              "on-background": "#323233",
+              "background": "#fcf9f8",
+              "surface-tint": "#006d37",
+              "surface-bright": "#fcf9f8",
+              "secondary-fixed-dim": "#d6d4d3",
+              "tertiary-fixed": "#dafce6",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "secondary-fixed": "#e5e2e1",
+              "primary-dim": "#00602f",
+              "primary-container": "#6bfe9c",
+              "secondary-dim": "#545353",
+              "on-primary-fixed": "#004a23",
+              "secondary-container": "#e5e2e1",
+              "on-primary-fixed-variant": "#006a35",
+              "inverse-primary": "#6bfe9c",
+              "surface": "#fcf9f8",
+              "primary-fixed-dim": "#5bef90",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "tertiary": "#486555",
+              "on-tertiary-fixed": "#335040",
+              "on-secondary": "#fbf8f8",
+              "surface-dim": "#dbdad9",
+              "inverse-surface": "#0e0e0e",
+              "surface-container-highest": "#e4e2e2",
+              "surface-container-low": "#f6f3f2",
+              "tertiary-fixed-dim": "#ccedd8",
+              "primary": "#006d37",
+              "inverse-on-surface": "#9e9c9c",
+              "on-surface-variant": "#5f5f5f",
+              "tertiary-dim": "#3c5949",
+              "error": "#9f403d",
+              "on-error": "#fff7f6",
+              "on-secondary-container": "#525151",
+              "on-primary": "#e3ffe4",
+              "on-error-container": "#752121",
+              "secondary": "#605f5f",
+              "surface-container": "#f0eded",
+              "on-tertiary-container": "#446252",
+              "on-primary-container": "#005f2f",
+              "surface-variant": "#e4e2e2"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-bg {
+            background: linear-gradient(to top, rgba(252, 249, 248, 1) 0%, rgba(252, 249, 248, 0.8) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface antialiased overflow-hidden">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 py-4 bg-transparent">
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 backdrop-blur-md p-1.5 pr-4 rounded-full shadow-sm">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Professional headshot of a smiling young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmWM_oaQTUPWyDHBcdweAyHEm_ghRt7mjo_58hU8KYtL3e43I-5CuhkwbWo5w_2X3pgFekpc_n8i_hyhUNzXR4IzlQUIzBU2xG1XyDg0vxOiotz1xPHtuT_DfyPmgn8bEeQxR8Xcg4JnuajqMssZ78afkq5mc7312Dj1L0aT8fqFVPNXKNS3pNVWm06zshLk1MnguYBwjiqC6dKM4MWT_yk-0hg1tcFtm145cZSHox6My4SVDAdD0Z9vCzqF3qjDM2KPn3uTt1pvo"/>
+</div>
+<span class="text-lg font-semibold tracking-tight text-emerald-700">Lumina</span>
+</div>
+<button class="w-11 h-11 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur-md rounded-full text-zinc-900 active:scale-97 transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Map Canvas (Background) -->
+<main class="relative h-screen w-full">
+<div class="absolute inset-0 bg-surface-container-low">
+<img alt="Map view" class="w-full h-full object-cover opacity-80 grayscale-[0.2]" data-alt="Modern minimalist city map with route highlighted" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt1GUcRZfJIKwAkujJDwVknrTb_mJr_4S4yJ6i7dZ1ARHD2HuxmSChsbg0t0BFjGUVCtlEyPq-N4sU7w3nosyvFPOhioMp_5uLEBRgglUOW42yo_BMFMT1zWPvHC9v2zK3DTCy5aCWEKigO7Iv-vE4oIhmonQ_PmfRKtaG1KFRK24bzZIFE9RuolsKyyBo1l20bpTUKbnf00QRm94HBbXgqdKQBwjYai6EFClYATBPAg0S9k-jqR2QbmYOn5Z52DrTDuUqHXfIfno"/>
+<!-- Simulated Route Overlay -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-3/4 h-1/2 border-l-4 border-b-4 border-dashed border-primary/40 rounded-bl-[4rem]"></div>
+</div>
+<!-- Pickup Marker -->
+<div class="absolute top-[30%] left-[25%] flex flex-col items-center">
+<div class="w-4 h-4 bg-primary rounded-full ring-8 ring-primary/20"></div>
+<div class="mt-2 px-3 py-1 bg-surface-container-lowest rounded-lg shadow-lg text-[10px] font-bold uppercase tracking-widest">Pickup</div>
+</div>
+<!-- Dropoff Marker -->
+<div class="absolute bottom-[45%] right-[20%] flex flex-col items-center">
+<div class="w-4 h-4 bg-on-surface rounded-full ring-8 ring-on-surface/10"></div>
+<div class="mt-2 px-3 py-1 bg-surface-container-lowest rounded-lg shadow-lg text-[10px] font-bold uppercase tracking-widest">Destination</div>
+</div>
+</div>
+<!-- Bottom Sheet (Ride Options) -->
+<section class="absolute bottom-0 left-0 w-full z-40 bg-surface-container-lowest rounded-t-[2.5rem] shadow-[0_-12px_40px_rgba(0,0,0,0.12)] max-h-[663px] overflow-hidden flex flex-col">
+<!-- Drag Handle -->
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mx-auto mt-4 mb-2"></div>
+<div class="px-6 py-4 overflow-y-auto">
+<header class="mb-6 flex justify-between items-end">
+<div>
+<span class="label-md text-on-surface-variant font-semibold tracking-widest uppercase text-[10px]">Your Trip</span>
+<h2 class="headline-md font-bold text-on-surface leading-none mt-1">Select Ride</h2>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 bg-surface-container-low rounded-xl">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+<span class="text-sm font-medium">Now</span>
+</div>
+</header>
+<!-- Ride Option Cards -->
+<div class="space-y-3">
+<!-- Lumina Go (Selected) -->
+<div class="relative group cursor-pointer bg-primary-container/20 ring-2 ring-primary/20 rounded-2xl p-4 flex items-center gap-4 transition-all active:scale-98">
+<div class="w-16 h-12 flex items-center justify-center bg-white rounded-xl shadow-sm">
+<img alt="Mini car" class="w-12 object-contain" data-alt="Compact white electric car side view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClJUiJp7enAs8q522nO-qFsSKR12VbLOsjCNqx8fwvIKPiRcLdS9FzxlJrebGKROoCGxRPc2Kn1grPAOgEi0YAHTvQU2U5vDUhSWwzqJ1zQ78TVbmHQ2lWYkw3e4LrnqJTSDtSpEQrWiU9K-bBY3jCffQzTgKraHzHSluutEZftbk0arTPpAKdiByhj8a0DN2cHYnP4IyE-uD2kjmfqe8xm5z7O53rCCmx7NdypcNNMhqI0icSrZI7ultkfAkVbaBfAfSFlXMup2I"/>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface">Lumina Go</h3>
+<p class="text-xs text-on-surface-variant">3 min away • Mini</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">$12.50</p>
+<span class="inline-flex items-center text-[10px] font-bold bg-primary text-on-primary px-1.5 py-0.5 rounded uppercase tracking-tighter">Best Value</span>
+</div>
+</div>
+<!-- Lumina Pro -->
+<div class="relative group cursor-pointer bg-surface-container-low hover:bg-surface-container-high rounded-2xl p-4 flex items-center gap-4 transition-all active:scale-98">
+<div class="w-16 h-12 flex items-center justify-center bg-white rounded-xl shadow-sm">
+<img alt="Sedan car" class="w-14 object-contain" data-alt="Modern dark gray sedan car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoquTYzJUSzV58D7HSfIwcAG2_DGg6Lp2HnXC4F_WnwZw76u4-B4bJ7eXMW7SSBMh7ZNAr-GOX__CcOiBAaC_l1N5RjLqPpnu8D8woCDbp4EJyJK3Szq8O_dv0IV1tBIemFLfy9ZgFhoGPJocyAWpKMWx2XnDhshqIuLWJ1icph6iWdmHsQ4sGt3wvamMt0A8P9GXj5WhNg02GH_E51pIDokVsnMUIfXvguvHeOg55fjIcGPJsjMeunqXDf3S44mfeSZ0ovyKKfJM"/>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface">Lumina Pro</h3>
+<p class="text-xs text-on-surface-variant">5 min away • Sedan</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface">$18.20</p>
+</div>
+</div>
+<!-- Lumina Luxe -->
+<div class="relative group cursor-pointer bg-surface-container-low hover:bg-surface-container-high rounded-2xl p-4 flex items-center gap-4 transition-all active:scale-98">
+<div class="w-16 h-12 flex items-center justify-center bg-white rounded-xl shadow-sm">
+<img alt="SUV car" class="w-14 object-contain" data-alt="Luxury black SUV" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD42jkNjQWlRbdlWEBgpKh7-srPt76Z8LgQ7eBrlWzM8l9kNUPt6USgq1M9xRR1qIqRh7M6ZxgNkROTBzQYKvxOzYVMQFIrTrCadw24BuvNPTotECQhAbelNrE7ueMrwwQ3A0TKhNUvvN403gxxudpd9uZspS0pYMC_jrHe8TlvpMNvqnYUdtKhcXfZXvaaaYT4M8a1KZ2kNqlgj5qYNyUSekkq3jbxgc-JAfaZlURl6FkvF8caKnCdXCN8RC7_fkuQG9gfLOxDRts"/>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-on-surface">Lumina Luxe</h3>
+<p class="text-xs text-on-surface-variant">8 min away • SUV</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface">$29.50</p>
+</div>
+</div>
+</div>
+<!-- Payment and Action -->
+<div class="mt-8 space-y-5 pb-32">
+<div class="flex items-center justify-between px-2">
+<div class="flex items-center gap-3">
+<div class="w-10 h-6 bg-secondary-container rounded-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="credit_card">credit_card</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Mastercard •••• 1234</p>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Personal Profile</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary py-5 rounded-[1.5rem] font-bold text-lg shadow-xl shadow-primary/20 active:scale-[0.97] transition-all">
+                        Book Lumina Go
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-xl rounded-t-[2rem] border-t-0 z-50 shadow-[0_-12px_24px_rgba(0,0,0,0.06)]">
+<!-- Home (Active because it's the primary ecosystem map context) -->
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/30 text-emerald-900 dark:text-emerald-100 rounded-2xl px-5 py-2 transition-all scale-100 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</a>
+<!-- Activity -->
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Activity</span>
+</a>
+<!-- Payments -->
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Payments</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-zinc-500 dark:text-zinc-400 px-5 py-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-sans text-[11px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

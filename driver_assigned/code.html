@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#dafce6",
+              "primary-fixed": "#6bfe9c",
+              "outline": "#7b7b7a",
+              "error-dim": "#4e0309",
+              "surface-container-high": "#eae8e7",
+              "error-container": "#fe8983",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#403f3f",
+              "outline-variant": "#b2b2b1",
+              "on-tertiary": "#e6ffee",
+              "on-surface": "#323233",
+              "on-background": "#323233",
+              "background": "#fcf9f8",
+              "surface-tint": "#006d37",
+              "surface-bright": "#fcf9f8",
+              "secondary-fixed-dim": "#d6d4d3",
+              "tertiary-fixed": "#dafce6",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "secondary-fixed": "#e5e2e1",
+              "primary-dim": "#00602f",
+              "primary-container": "#6bfe9c",
+              "secondary-dim": "#545353",
+              "on-primary-fixed": "#004a23",
+              "secondary-container": "#e5e2e1",
+              "on-primary-fixed-variant": "#006a35",
+              "inverse-primary": "#6bfe9c",
+              "surface": "#fcf9f8",
+              "primary-fixed-dim": "#5bef90",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "tertiary": "#486555",
+              "on-tertiary-fixed": "#335040",
+              "on-secondary": "#fbf8f8",
+              "surface-dim": "#dbdad9",
+              "inverse-surface": "#0e0e0e",
+              "surface-container-highest": "#e4e2e2",
+              "surface-container-low": "#f6f3f2",
+              "tertiary-fixed-dim": "#ccedd8",
+              "primary": "#006d37",
+              "inverse-on-surface": "#9e9c9c",
+              "on-surface-variant": "#5f5f5f",
+              "tertiary-dim": "#3c5949",
+              "error": "#9f403d",
+              "on-error": "#fff7f6",
+              "on-secondary-container": "#525151",
+              "on-primary": "#e3ffe4",
+              "on-error-container": "#752121",
+              "secondary": "#605f5f",
+              "surface-container": "#f0eded",
+              "on-tertiary-container": "#446252",
+              "on-primary-container": "#005f2f",
+              "surface-variant": "#e4e2e2"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-bg {
+            background-color: rgba(252, 249, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+        }
+        .gradient-primary {
+            background: linear-gradient(135deg, #006d37 0%, #6bfe9c 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface overflow-hidden">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 py-4 bg-transparent no-border-tonal-overlap flat-no-shadows">
+<div class="flex items-center gap-3 active:scale-97 transition-all cursor-pointer">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional portrait of a male user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLVv1SA1ZIgUIidrqYMt1nSGfR8XTXCk9ERvCGQGRj_ktcguPxQ2Wi_EnNjZZZ-2bWfHWSVU7DIYOF60amPAypLK-Jonp_FHijrz7wlX1dBJMu69G8IiNqGx-JT5I5mOv4Cck8014B_yJ3G2e_RN_C45haMBOgMsFxE2sfZM6P0yZC1Fbpughema39W4aKNocnHBLZEpQ5UWWoIOFSUv87osdl_AsF6pUw0BMiodGwfRnBRE7gT-EnEoDbxO4GvqhFAzxowCV2CdU"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm text-on-surface-variant hover:opacity-80 active:scale-97 transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Map Canvas (Full Screen) -->
+<main class="relative h-screen w-full bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img alt="City Map" class="w-full h-full object-cover grayscale opacity-40" data-alt="Top down aerial view of city street grid" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtqlL7Lq1yZba86zRPjS0CktkVdTNzT1HXemjJ2FuUEjj2Sad75q_oONqc22HnzJhNRGlBzKhOkb3ygxC6-mtIt92WLT9dyprET4FUFfvmxOO-LOU2vKEXRTTbkf57L6kn9M38InGscGKIHExRGYY3aPXqiZ97fPF1Um6vQUVonpKv9a70xdOQSdDpOFMLAlCCRq6KSeVnIPJuU2x9fcMNVFFed1e3xHKQOpIaSVPfjbTfasw5hHrX8TozENLyHetsqYesoiZwXhc"/>
+<!-- Driver Location Indicator (Simulated) -->
+<div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative flex flex-col items-center">
+<div class="p-2 bg-primary rounded-full shadow-lg shadow-primary/20 animate-pulse">
+<span class="material-symbols-outlined text-white text-[32px]" data-icon="local_taxi">local_taxi</span>
+</div>
+<div class="mt-2 px-3 py-1 gradient-primary rounded-full shadow-lg">
+<span class="text-[10px] font-bold text-on-primary tracking-widest uppercase">Driver Nearby</span>
+</div>
+</div>
+</div>
+<!-- User Pickup Point -->
+<div class="absolute top-2/3 left-1/3 -translate-x-1/2 -translate-y-1/2">
+<div class="w-4 h-4 bg-on-surface rounded-full ring-4 ring-on-surface/10"></div>
+<div class="absolute top-6 left-1/2 -translate-x-1/2 bg-surface-container-lowest px-3 py-1.5 rounded-xl shadow-xl whitespace-nowrap">
+<p class="text-xs font-bold text-on-surface">Pickup Location</p>
+</div>
+</div>
+</div>
+<!-- Float Map Actions -->
+<div class="absolute top-20 right-5 flex flex-col gap-3 z-10">
+<button class="w-12 h-12 glass-panel rounded-2xl flex items-center justify-center shadow-lg text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="my_location">my_location</span>
+</button>
+<button class="w-12 h-12 glass-panel rounded-2xl flex items-center justify-center shadow-lg text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+</button>
+</div>
+<!-- Kinetic Bottom Sheet -->
+<div class="absolute bottom-0 left-0 w-full z-40">
+<div class="bg-surface-container-lowest rounded-t-[2.5rem] shadow-[0_-20px_50px_rgba(0,0,0,0.1)] px-6 pt-3 pb-12">
+<!-- Pull Indicator -->
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mx-auto mb-8"></div>
+<!-- Status Header -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="inline-block px-3 py-1 bg-tertiary-container text-on-tertiary-container text-[11px] font-bold tracking-wider uppercase rounded-full mb-3">
+                            Arriving in 2 mins
+                        </span>
+<h1 class="text-3xl font-black text-on-surface leading-tight tracking-tight">John is on his way</h1>
+</div>
+<div class="text-right">
+<div class="text-2xl font-black text-primary">LUM-123</div>
+<p class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Plate Number</p>
+</div>
+</div>
+<!-- Driver & Vehicle Bento Grid -->
+<div class="grid grid-cols-12 gap-4 mb-8">
+<!-- Driver Card -->
+<div class="col-span-12 md:col-span-7 bg-surface-container-low rounded-3xl p-5 flex items-center gap-4">
+<div class="relative">
+<img alt="Driver Photo" class="w-16 h-16 rounded-2xl object-cover grayscale" data-alt="Close up portrait of a smiling male driver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCdXAjOP9oLw39csvNiBK55IP8Vlt-J2trxCKP_TsfQCN1nsmkTxaZrFSim6yOTLQS_mO46KSwha6Yyrs9usbWqqnPmJa0Z-5ggHXcDNgZRBSBHugvZ7c4OkpfVA9e4b5CayfjYCndKEEVpvO_-dJjjeI7qcYNIXg9hc6tn577eiaWnGs9hDvEjwQZtC3Y3eBmTfC90cguC__hjCq-jw4c4-WT6-6ejE2_RArUr_34-DZqk-eyXmog5qgJPtVrcjjHVgPjiaG674w"/>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded-lg flex items-center gap-0.5 border-2 border-surface-container-low">
+                                4.9 <span class="material-symbols-outlined text-[10px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div>
+<p class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest mb-0.5">Your Professional Driver</p>
+<h2 class="text-xl font-bold text-on-surface">John Anderson</h2>
+<p class="text-sm text-on-surface-variant">Top-rated Premier Partner</p>
+</div>
+</div>
+<!-- Vehicle Card -->
+<div class="col-span-12 md:col-span-5 bg-surface-container-high rounded-3xl p-5 flex flex-col justify-center">
+<p class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Vehicle</p>
+<h3 class="text-lg font-bold text-on-surface leading-tight">White Tesla Model 3</h3>
+<p class="text-sm text-primary font-medium">Electric • Sustainable</p>
+</div>
+</div>
+<!-- Quick Actions Layout -->
+<div class="flex items-center gap-3 mb-10">
+<button class="flex-1 gradient-primary py-4 rounded-2xl flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-white" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-white font-bold tracking-tight">Message</span>
+</button>
+<button class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-14 h-14 bg-surface-container-low rounded-2xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="ios_share">ios_share</span>
+</button>
+</div>
+<!-- Secondary Actions -->
+<div class="flex flex-col gap-4 border-t border-surface-container-high pt-6">
+<button class="w-full flex justify-between items-center px-4 py-2 text-error font-semibold hover:bg-error-container/10 rounded-xl transition-all">
+<span>Cancel Ride</span>
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Navigation suppressed per rules for transactional/task-focused trip screens -->
+</body></html>

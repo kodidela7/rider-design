@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add New Card - Lumina Velocity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#5f5f5f",
+              "surface-container-highest": "#e4e2e2",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#323233",
+              "tertiary-fixed": "#dafce6",
+              "surface-container": "#f0eded",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "surface": "#fcf9f8",
+              "primary-fixed": "#6bfe9c",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "primary": "#006d37",
+              "on-background": "#323233",
+              "inverse-primary": "#6bfe9c",
+              "surface-container-low": "#f6f3f2",
+              "on-primary-fixed": "#004a23",
+              "inverse-surface": "#0e0e0e",
+              "surface-dim": "#dbdad9",
+              "on-secondary-container": "#525151",
+              "tertiary-container": "#dafce6",
+              "on-secondary": "#fbf8f8",
+              "on-primary-container": "#005f2f",
+              "on-error": "#fff7f6",
+              "surface-variant": "#e4e2e2",
+              "outline-variant": "#b2b2b1",
+              "outline": "#7b7b7a",
+              "surface-container-high": "#eae8e7",
+              "primary-dim": "#00602f",
+              "primary-fixed-dim": "#5bef90",
+              "secondary-fixed-dim": "#d6d4d3",
+              "on-secondary-fixed": "#403f3f",
+              "tertiary-dim": "#3c5949",
+              "on-tertiary-fixed": "#335040",
+              "secondary-container": "#e5e2e1",
+              "secondary-fixed": "#e5e2e1",
+              "tertiary-fixed-dim": "#ccedd8",
+              "on-primary": "#e3ffe4",
+              "on-error-container": "#752121",
+              "primary-container": "#6bfe9c",
+              "on-tertiary-container": "#446252",
+              "error-container": "#fe8983",
+              "secondary": "#605f5f",
+              "error-dim": "#4e0309",
+              "surface-bright": "#fcf9f8",
+              "surface-tint": "#006d37",
+              "secondary-dim": "#545353",
+              "tertiary": "#486555",
+              "on-tertiary": "#e6ffee",
+              "on-primary-fixed-variant": "#006a35",
+              "error": "#9f403d",
+              "inverse-on-surface": "#9e9c9c",
+              "background": "#fcf9f8"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(0, 109, 55, 0.9) 0%, rgba(0, 74, 35, 1) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f8] dark:bg-slate-950 flex items-center justify-between px-5 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#006d37] dark:text-[#6bfe9c] active:scale-95 duration-200 hover:bg-[#e4e2e2] p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Inter'] headline-md text-2xl font-semibold tracking-tight text-[#323233] dark:text-slate-100">Payment Methods</h1>
+</div>
+<div class="flex items-center">
+<span class="style_brand_logo font-bold text-xl text-[#006d37] dark:text-[#6bfe9c]">Lumina</span>
+</div>
+</header>
+<main class="flex-grow px-5 py-6 max-w-lg mx-auto w-full mb-24">
+<!-- Visual Card Preview (Kinetic Minimalist Layering) -->
+<section class="mb-10">
+<div class="glass-card w-full aspect-[1.58/1] rounded-3xl p-8 text-on-primary shadow-xl relative overflow-hidden flex flex-col justify-between">
+<!-- Abstract Grain Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(circle_at_50%_50%,#fff_0%,transparent_100%)]"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-12 h-10 bg-primary-container/20 rounded-lg flex items-center justify-center backdrop-blur-md">
+<span class="material-symbols-outlined text-primary-container" data-icon="contactless">contactless</span>
+</div>
+<div class="italic font-bold text-xl tracking-tighter opacity-90">Lumina <span class="font-normal opacity-70">Velocity</span></div>
+</div>
+<div class="space-y-6 relative z-10">
+<div class="text-2xl tracking-[0.25em] font-medium drop-shadow-sm">
+                        •••• •••• •••• ••••
+                    </div>
+<div class="flex justify-between items-end">
+<div class="space-y-1">
+<span class="block text-[10px] uppercase tracking-widest opacity-60 font-bold">Card Holder</span>
+<span class="block text-sm font-medium tracking-wide uppercase">Your Name Here</span>
+</div>
+<div class="space-y-1 text-right">
+<span class="block text-[10px] uppercase tracking-widest opacity-60 font-bold">Expires</span>
+<span class="block text-sm font-medium tracking-wide">MM/YY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section class="space-y-8">
+<header>
+<span class="font-['Inter'] label-md uppercase tracking-wider font-bold text-[11px] text-on-surface-variant block mb-2">Add New Card Details</span>
+<p class="text-on-surface-variant text-sm">Fill in your information to securely add a new payment method.</p>
+</header>
+<form class="space-y-6">
+<!-- Card Number Input -->
+<div class="space-y-2">
+<label class="font-['Inter'] label-md uppercase tracking-wider font-bold text-[10px] text-on-surface-variant px-1" for="card_number">Card Number</label>
+<div class="relative group">
+<input class="w-full h-14 px-5 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-lg font-medium tracking-wider placeholder:text-outline/50" id="card_number" placeholder="0000 0000 0000 0000" type="text"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-primary p-2 hover:bg-primary-container/30 rounded-lg transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span>
+</button>
+</div>
+</div>
+<!-- Expiry & CVV Row -->
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-['Inter'] label-md uppercase tracking-wider font-bold text-[10px] text-on-surface-variant px-1" for="expiry">Expiry Date</label>
+<input class="w-full h-14 px-5 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-lg font-medium placeholder:text-outline/50" id="expiry" placeholder="MM/YY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-['Inter'] label-md uppercase tracking-wider font-bold text-[10px] text-on-surface-variant px-1" for="cvv">CVV</label>
+<input class="w-full h-14 px-5 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-lg font-medium placeholder:text-outline/50" id="cvv" placeholder="•••" type="password"/>
+</div>
+</div>
+<!-- Holder Name Input -->
+<div class="space-y-2">
+<label class="font-['Inter'] label-md uppercase tracking-wider font-bold text-[10px] text-on-surface-variant px-1" for="cardholder">Cardholder Name</label>
+<input class="w-full h-14 px-5 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-lg font-medium placeholder:text-outline/50" id="cardholder" placeholder="Enter full name" type="text"/>
+</div>
+<!-- Toggle for Default -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl mt-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="star">star</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Set as default</p>
+<p class="text-[11px] text-on-surface-variant">Use this for all future rides</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</form>
+</section>
+</main>
+<!-- Bottom Action Button (Signature Component) -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-surface/80 backdrop-blur-xl z-50">
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary h-16 rounded-3xl font-bold text-lg tracking-wide shadow-lg active:scale-[0.97] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="save" style="font-variation-settings: 'FILL' 1;">save</span>
+            Save Card
+        </button>
+</div>
+<!-- Background Decoration (Asymmetric Editorial Style) -->
+<div class="fixed top-24 -right-16 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl -z-10"></div>
+<div class="fixed bottom-48 -left-20 w-80 h-80 bg-tertiary-container/10 rounded-full blur-3xl -z-10"></div>
+</body></html>

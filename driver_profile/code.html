@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#fff7f6",
+              "inverse-on-surface": "#9e9c9c",
+              "tertiary-container": "#dafce6",
+              "primary-fixed-dim": "#5bef90",
+              "on-tertiary": "#e6ffee",
+              "primary-container": "#6bfe9c",
+              "surface-variant": "#e4e2e2",
+              "error-container": "#fe8983",
+              "surface-dim": "#dbdad9",
+              "on-background": "#323233",
+              "surface-container-low": "#f6f3f2",
+              "on-secondary-fixed": "#403f3f",
+              "inverse-primary": "#6bfe9c",
+              "on-tertiary-fixed": "#335040",
+              "outline-variant": "#b2b2b1",
+              "secondary-fixed-dim": "#d6d4d3",
+              "surface-tint": "#006d37",
+              "on-primary-fixed": "#004a23",
+              "on-error-container": "#752121",
+              "tertiary-fixed-dim": "#ccedd8",
+              "on-surface-variant": "#5f5f5f",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#0e0e0e",
+              "tertiary-fixed": "#dafce6",
+              "on-secondary-container": "#525151",
+              "surface-container-highest": "#e4e2e2",
+              "on-tertiary-fixed-variant": "#4f6d5c",
+              "on-primary-container": "#005f2f",
+              "secondary-fixed": "#e5e2e1",
+              "on-secondary": "#fbf8f8",
+              "on-surface": "#323233",
+              "secondary-container": "#e5e2e1",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "tertiary-dim": "#3c5949",
+              "surface-container-lowest": "#ffffff",
+              "error": "#9f403d",
+              "surface": "#fcf9f8",
+              "outline": "#7b7b7a",
+              "secondary-dim": "#545353",
+              "primary-fixed": "#6bfe9c",
+              "primary": "#006d37",
+              "surface-container": "#f0eded",
+              "secondary": "#605f5f",
+              "on-tertiary-container": "#446252",
+              "on-primary-fixed-variant": "#006a35",
+              "on-primary": "#e3ffe4",
+              "surface-container-high": "#eae8e7",
+              "tertiary": "#486555",
+              "primary-dim": "#00602f",
+              "error-dim": "#4e0309",
+              "background": "#fcf9f8"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcf9f8;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased pb-32">
+<!-- TopAppBar Section -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8]/80 backdrop-blur-xl bg-gradient-to-b from-[#f6f3f2] to-transparent shadow-[0_12px_24px_rgba(50,50,51,0.06)]">
+<div class="flex justify-between items-center h-16 px-5 w-full">
+<button class="p-2 hover:bg-[#e4e2e2]/50 transition-colors active:scale-95 duration-200 ease-out rounded-full">
+<span class="material-symbols-outlined text-[#323233]" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Inter'] font-semibold tracking-tight text-on-surface text-lg uppercase tracking-wider text-[#006d37]">Driver Console</h1>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/15">
+<img class="w-full h-full object-cover" data-alt="Driver profile photo of Alex Driver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWMRBajREFMCLxNDG46lO_lZP_6EfNoDFVEbACZttr0jPmPzHbNk3KUuXwXRmkI23LqVoKhQ_UUdtWfKTBBYIyNc5HubxPDBcMwJduaPNy3SY-vxjHtU2I0Rf9eZVSEpmQ6OaHLf5IUoDIHVtVL5ilPT7qK-JzH66ralaHBM4HpgHVtZR0hEcQoEwxqWn3WcLZek0eX2dcQHbfDR6LVxU9oqxmMuOXxXYF9OjEGPnZx2fe95WXdD2xulPYB01DTWSQuK1tzm1s_d0"/>
+</div>
+</div>
+</header>
+<main class="mt-20 px-5 space-y-10">
+<!-- Hero Section: Profile Identity -->
+<section class="flex flex-col items-center pt-8">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-[2.5rem] bg-surface-container-low p-1 shadow-lg">
+<img class="w-full h-full object-cover rounded-[2.25rem]" data-alt="Close up portrait of Alex Driver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU5YGXZMZzLybz1jacge7TuT2aYobgrkITWCD3YgTGDhGMH_EokX_9Nh6g108Cnh7kvRDf_Z4_pRhfL1cyw2zWJiV0iHFZJMYFexV6z_K2VIj-I_tSG0uJntPuEnuwYnXB00cn1LZEm7cBzZENMgcwiFR6dA_omHPtb4rWf-iP8eNGaqaSICNiI35RVwgNY1TZ9fJWiMzbi9tQK2rwIK-oAEmgar9nSvDk01IETo5-V5Kpk9qU_dvm9x9k3IxtlMMuQ6y-8gZeFdY"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary text-on-primary px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.98</span>
+</div>
+</div>
+<div class="text-center space-y-1">
+<h2 class="text-[1.75rem] font-semibold tracking-tight text-on-surface">Alex Driver</h2>
+<p class="text-on-surface-variant font-medium">Gold Tier • Member since 2021</p>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-2 gap-4">
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-[2rem] shadow-[0_12px_24px_rgba(50,50,51,0.06)] flex justify-between items-center overflow-hidden relative">
+<div class="space-y-1 z-10">
+<p class="text-[0.75rem] font-semibold uppercase tracking-widest text-on-surface-variant">Total Trips</p>
+<p class="text-4xl font-bold tracking-tighter text-on-surface">2,482</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="local_taxi">local_taxi</span>
+</div>
+<div class="bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider">
+                    Top 5%
+                </div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-[2rem] space-y-1">
+<p class="text-[0.65rem] font-semibold uppercase tracking-widest text-on-surface-variant">Years with Lumina</p>
+<p class="text-2xl font-bold text-on-surface">3.5</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-[2rem] space-y-1">
+<p class="text-[0.65rem] font-semibold uppercase tracking-widest text-on-surface-variant">Acceptance Rate</p>
+<p class="text-2xl font-bold text-primary">98%</p>
+</div>
+</section>
+<!-- Profile Details List -->
+<section class="space-y-6">
+<h3 class="text-[0.75rem] font-semibold uppercase tracking-widest text-on-surface-variant ml-2">Account Details</h3>
+<div class="space-y-3">
+<!-- Vehicle Details Card -->
+<div class="bg-surface-container-high p-5 rounded-xl flex items-center justify-between hover:bg-surface-container-highest transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="electric_car">electric_car</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Tesla Model 3</p>
+<p class="text-sm text-on-surface-variant">White • ABC-1234</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Document Verification Card -->
+<div class="bg-surface-container-high p-5 rounded-xl flex items-center justify-between hover:bg-surface-container-highest transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Documents</p>
+<p class="text-sm text-on-surface-variant">License, Insurance</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold uppercase text-primary">Verified</span>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<!-- Bank Account Card -->
+<div class="bg-surface-container-high p-5 rounded-xl flex items-center justify-between hover:bg-surface-container-highest transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Bank Account</p>
+<p class="text-sm text-on-surface-variant">Chase •••• 8829</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Logout Action -->
+<section class="pt-4">
+<button class="w-full py-5 rounded-[1.5rem] bg-surface-container-low text-error font-bold flex items-center justify-center gap-2 active:scale-[0.97] transition-all hover:bg-error/5">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Logout
+            </button>
+<p class="text-center text-[11px] text-outline mt-8 uppercase tracking-[0.2em]">Lumina Velocity v4.2.0</p>
+</section>
+</main>
+<!-- BottomNavBar Section -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#ffffff]/80 backdrop-blur-2xl rounded-t-[2.5rem] shadow-[0_-12px_24px_rgba(50,50,51,0.08)]">
+<div class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Go Online</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Activity</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#323233]/60 px-4 py-2 hover:text-[#006d37] transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="reviews">reviews</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Ratings</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#dafce6] text-[#006d37] rounded-[2rem] px-6 py-2 active:scale-90 transition-transform duration-150 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="account_circle" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+</body></html>
